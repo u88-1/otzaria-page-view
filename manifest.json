@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "com.otzaria.page-view",
+  "name": "צורת הדף",
+  "version": "1.18.1",
+  "description": "צורת הדף עם פאנל מפרשים שנגרר, מתעגן וצף; דף מודפס לכל ספר עם עמודות מותאמות וספר נוסף לצד הטקסט; הדגשות והערות; מצב כהה; הדפסה וייצוא PDF",
+  "author": "u88-1",
+  "minAppVersion": "0.9.98.1",
+  "sdkVersion": "1.x",
+  "stability": "experimental",
+  "entrypoint": "index.html",
+  "permissions": [
+    "library.books.read",
+    "library.content.read",
+    "library.links.read",
+    "reader.open",
+    "plugin.storage.read",
+    "plugin.storage.write",
+    "reader.context_menu",
+    "app.startup_contributions"
+  ],
+  "contributes": {
+    "toolTab": {
+      "title": "צורת הדף",
+      "order": 330,
+      "defaultPinned": true,
+      "iconName": "book_24_regular"
+    },
+    "startup": {
+      "contextMenuItems": [
+        {
+          "id": "page-view-open",
+          "type": "item",
+          "title": "פתח ספר זה בצורת הדף",
+          "icon": "book_24_regular",
+          "openPlugin": true,
+          "contexts": [
+            "reader-selection",
+            "reader-page-shape-selection",
+            "reader-book",
+            "reader-pdf",
+            "reader-pdf-selection"
+          ]
+        }
+      ]
+    }
+  },
+  "icon": "icon/icon.png"
+}
